@@ -6,3 +6,6 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Windows/WSL download metadata
+*:Zone.Identifier
