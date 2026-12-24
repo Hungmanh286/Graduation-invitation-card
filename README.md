@@ -1,5 +1,6 @@
 # Graduation Invitation Card — UET 2026
 
+[![CI](https://github.com/Hungmanh286/Graduation-invitation-card/actions/workflows/ci.yml/badge.svg)](https://github.com/Hungmanh286/Graduation-invitation-card/actions/workflows/ci.yml)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
